@@ -1,0 +1,19 @@
+# Anthropic SDK
+anthropic>=0.40.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Data validation
+pydantic>=2.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+# Utilities
+rich>=13.0.0
+tabulate>=0.9.0
+
+# UI (Phase 6 — install when ready)
+# streamlit>=1.35.0
